@@ -1,0 +1,54 @@
+{
+  "name": "underwatt-cli",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "main": "index.cjs",
+  "bin": {
+    "underwatt": "index.cjs"
+  },
+  "description": "A simple Node.js CLI tool to view and set Intel RAPL power limits (PL0/PL1) on Linux.",
+  "keywords": [
+    "intel",
+    "rapl",
+    "intel rapl",
+    "rapl cli",
+    "intel rapl cli",
+    "rapl power limit",
+    "cpu power limit",
+    "pl0",
+    "pl1",
+    "powercap",
+    "cpu throttling",
+    "cpu energy control",
+    "intel cpu power",
+    "rapl power management",
+    "rapl power control",
+    "linux cli",
+    "nodejs cli",
+    "system utility",
+    "cpu performance",
+    "energy monitoring",
+    "power management tool",
+    "cpu power capping",
+    "power limit tool",
+    "intel power limit",
+    "linux power tool",
+    "node cli tool",
+    "linux performance tool",
+    "cpu energy limiter",
+    "rapl monitoring"
+  ],
+  "author": "Muneeb Usmani",
+  "license": "GPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/muneebusmani/underwatt-cli"
+  },
+  "bugs": {
+    "url": "https://github.com/muneebusmani/underwatt-cli/issues"
+  },
+  "homepage": "https://github.com/muneebdev/underwatt-cli#readme",
+  "dependencies": {
+    "commander": "^14.0.1"
+  }
+}
